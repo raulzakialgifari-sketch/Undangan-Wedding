@@ -45,11 +45,11 @@
   <div class="container">
     <div class="ornamen">❀ ✦ ❀</div>
     <p>UNDANGAN PERNIKAHAN</p>
-    <h1>Nama Mempelai</h1>
+    <h1>Zaskia & Raul </h1>
     <p>Dengan penuh kebahagiaan,</p>
     <p>kami mengundang Anda untuk hadir</p>
     <p>di hari istimewa kami.</p>
-    <h3>12 Desember 2027</h3>
+    <h3>23 Januari 2027</h3>
     <button onclick="alert('Terima kasih atas kunjungannya!')">
       Buka Undangan
     </button>
